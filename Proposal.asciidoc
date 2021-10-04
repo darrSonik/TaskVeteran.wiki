@@ -9,8 +9,9 @@ TaskVeteran is a cross-platform desktop GUI app that will store data related to 
 * A simple to-do-list may be in the form of a tree structure, but a graph structure allows extended features, such as list-linking
 * The app will only keep a single but large graph
 * A concept of *Views* makes it possible to only view sections of the entire graph at a time, based on preferences
-** If one desires to view items that are children, not necessarily immediate, of the *Study* item, they can create a view that points to that item as the root
-** Views are more like rooms in a chat app or tabs in a browser
+** If one desires to only view items that are children, not necessarily immediate, of, let's say, the *Study* item, they can create a view that points to that item as the root
+** Views are more like rooms in a chat app, or tabs in a browser, and can be switched similarly
+** Views can have filters applied to them, showing only the items that match the criteria
 
 = User Interface
 
