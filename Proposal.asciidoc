@@ -1,0 +1,40 @@
+:indradb_site: https://github.com/indradb/indradb
+
+= About the App
+
+TaskVeteran is a cross-platform desktop GUI app that will store data related to the to-do-list in a graph database locally in the machine.
+
+* The purpose is to make to-do-list management powerful and flexible
+* It supports infinite hierarchical organization of list items
+* A simple to-do-list may be in the form of a tree structure, but a graph structure allows extended features, such as list-linking
+* The app will only keep a single but large graph
+* A concept of *Views* makes it possible to only view sections of the entire graph at a time, based on preferences
+** If one desires to view items that are children, not necessarily immediate, of the *Study* item, they can create a view that points to that item as the root
+** Arshan540
+Views are more like rooms in a chat app or tabs in a browser
+
+= User Interface
+
+Qt is preferred for developing the UI for the following reasons:
+
+* It's cross-platform, supporting Windows, macOS, and Linux distributions
+* Supports custom widgets and isn't reliant on native OS widgets, ensuring consistency
+* Well-designed IDE for WYSIWYG UI design
+* Faster build times than most other C++ GUI frameworks
+* Rich in features and stable
+* Written in C++, which leads to high performance
+* Huge community
+
+= Data Storage
+
+A graph database, such as {indradb_site}[IndraDB], will be utilized for data storage, for the reasoning below:
+
+* A graph database will be much more appropriate since the data related to the to-do-list is in the form of a graph data structure
+* IndraDB is written in Rust, which is the language of choice for the engine of TaskVeteran
+* IndraDB features a https://crates.io/crates/indradb-lib[library] just like SQLite, besides a client and a server, which allows standalone integration of the database system, requiring no separate program
+* IndraDB is stable and https://docs.rs/indradb-lib/2.1.0/indradb/[well-documented]
+
+= Future Plans
+
+* Cloud-based storage
+* Mobile support, such as Android and iOS
