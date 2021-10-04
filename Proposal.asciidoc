@@ -10,8 +10,7 @@ TaskVeteran is a cross-platform desktop GUI app that will store data related to 
 * The app will only keep a single but large graph
 * A concept of *Views* makes it possible to only view sections of the entire graph at a time, based on preferences
 ** If one desires to view items that are children, not necessarily immediate, of the *Study* item, they can create a view that points to that item as the root
-** Arshan540
-Views are more like rooms in a chat app or tabs in a browser
+** Views are more like rooms in a chat app or tabs in a browser
 
 = User Interface
 
