@@ -44,6 +44,7 @@ The app is planned to be modular in design. It's going to have the following mod
 ** Written in Rust as a dynamic/shared library
 * CLI
 ** Powered by https://github.com/clap-rs/clap[clap]
+*** clap is recommended in the https://rust-cli.github.io/book/tutorial/cli-args.html#parsing-cli-arguments-with-structopt[official Rust CLI manual]
 ** Written in Rust as an executable
 * GUI
 ** Powered by Qt
