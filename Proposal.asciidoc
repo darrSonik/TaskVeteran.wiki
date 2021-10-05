@@ -1,4 +1,5 @@
 :indradb_site: https://github.com/indradb/indradb
+:clap_site: https://github.com/clap-rs/clap
 
 = About the App
 
@@ -15,7 +16,16 @@ TaskVeteran is a cross-platform desktop GUI app that will store data related to 
 
 = User Interface
 
-Qt is preferred for developing the UI for the following reasons:
+== Command-line
+
+{clap_site}[clap] is used for developing the CLI. The CLI version of TaskVeteran has the following features:
+
+* CRUD: Create, remove, update, and delete, to-do-list items
+* Organize list items based on the popular graph data structure
+
+== Graphical
+
+Qt is preferred for developing the GUI for the following reasons:
 
 * It's cross-platform, supporting Windows, macOS, and Linux distributions
 * Supports custom widgets and isn't reliant on native OS widgets, ensuring consistency
@@ -24,6 +34,8 @@ Qt is preferred for developing the UI for the following reasons:
 * Rich in features and stable
 * Written in C++, which leads to high performance
 * Huge community
+
+> Note: All the CLI features are part of the GUI module of TaskVeteran.
 
 = Data Storage
 
@@ -43,7 +55,7 @@ The app is planned to be modular in design. It's going to have the following mod
 ** Data querying, storage, and retrieval powered by {indradb_site}[IndraDB]
 ** Written in Rust as a dynamic/shared library
 * CLI
-** Powered by https://github.com/clap-rs/clap[clap]
+** Powered by {clap_site}[clap]
 *** clap is recommended in the https://rust-cli.github.io/book/tutorial/cli-args.html#parsing-cli-arguments-with-structopt[official Rust CLI manual]
 ** Written in Rust as an executable
 * GUI
