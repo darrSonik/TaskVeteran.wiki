@@ -1,5 +1,6 @@
 :indradb_site: https://github.com/indradb/indradb
 :clap_site: https://github.com/clap-rs/clap
+:petgraph_site: https://github.com/petgraph/petgraph 
 
 = About the App
 
@@ -38,6 +39,8 @@ Qt is preferred for developing the GUI for the following reasons:
 > Note: All the CLI features are part of the GUI module of TaskVeteran.
 
 = Data Storage
+
+Update: IndraDB is too low-level and has no documentation other than an API reference. Unfortunately, no proper embedded graph database library could be found for Rust or C/C++. Therefore, a graph library has been decided to fulfil the needs. {petgraph_site}[petgraph] is what we've chosen. It allows serialization/deserialization along with features related to dealing with the graph data structure. Moreover, it's properly documented.
 
 A graph database, such as {indradb_site}[IndraDB], will be utilized for data storage, for the reasoning below:
 
